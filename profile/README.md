@@ -27,7 +27,7 @@ We DO NOT support pull request, if you open a pull request we will close it.
 "Don't Panic!" This sentence appears repeatedly on the cover of "The Hitchhiker's Guide to the Galaxy". We also want to quote this sentence.<br>
 Want to feedback , please send email to mail list <e-comos-user-feedback@groups.io>
 ## Release Notes
-**Nothing here now!** <br>
+E-comOS Version 0.01 is [released](https://github.com/e-comos/e-comos/releases/tag/v0.01)!
 
 -----------------------------------------------------
 
